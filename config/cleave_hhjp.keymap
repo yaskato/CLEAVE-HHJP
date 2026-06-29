@@ -48,7 +48,7 @@
 			compatible = "zmk,behavior-mod-morph";
 			label = "BT_CLR_MORPH";
 			#binding-cells = <0>;
-			bindings = <&kp DEL>, <&bt BT_CLR>;
+			bindings = <&kp Y>, <&bt BT_CLR>;
 			mods = <(MOD_LCTL|MOD_RCTL)>;
 		};
 	};
