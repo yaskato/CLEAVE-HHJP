@@ -71,7 +71,7 @@
 			display-name = "Fn";
 			bindings = <
     &kp ESC  &kp F1  &kp F2   &kp F3   &kp F4   &kp F5     &kp F6                              &kp F7   &kp F8   &kp F9   &kp F10  &kp F11  &kp F12  &kp INS  &kp DEL
-    &kp CAPS &bt1    &bt2     &bt3     &bt4     &bt5                                           &btclr   &trans   &kp PSCRN &kp SLCK &kp PAUSE_BREAK &kp UP &trans &trans
+    &kp CAPS &bt1    &bt2     &bt3     &bt4     &bt5                                           &btclr   &trans   &kp PSCRN &kp SLCK &kp PAUSE_BREAK &kp UP &kp F13 &trans
     &trans   &kp C_VOL_DN &kp C_VOL_UP &kp C_MUTE &kp C_EJECT &trans                           &kp STAR &kp FSLH &kp HOME &kp PG_UP &kp LEFT &kp RIGHT &trans
     &trans   &trans   &trans   &trans   &trans   &trans                                        &kp PLUS &kp MINUS &kp END &kp PG_DN &kp DOWN &trans   &kp PG_UP   &trans
     &trans   &trans   &trans   &trans   &trans   &trans                                        &trans   &trans   &trans   &trans   &trans   &kp HOME   &kp PG_DN   &kp END
