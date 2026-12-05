@@ -8,7 +8,7 @@
 
 / {
 	chosen {
-		zmk,physical-layout = &cleave_hhjp_physical_layout;
+		zmk,physical-layout = &cleave_hhjp_physical_layout,battery = &vbatt;
 	};
 
 	cleave_hhjp_physical_layout: cleave_hhjp_physical_layout {
