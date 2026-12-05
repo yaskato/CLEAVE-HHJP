@@ -24,3 +24,12 @@
 		, <&gpio0 9 (GPIO_ACTIVE_HIGH | GPIO_PULL_DOWN)>   // NFC1 (P0.09)
 		;
 };
+
+# バッテリ表示が最大時93%になっていたのを100%になるように調整(503000のところ)
+&vbatt {
+　　compatible = "zmk,battery-voltage-divider";
+　　io-channels = <&adc 7>;
+　　power-gpios = <&gpio0 14 (GPIO_OPEN_DRAIN | GPIO_ACTIVE_LOW)>;
+　　output-ohms = <503000>;
+　　full-ohms = <(1000000 + 503000)>;
+};
