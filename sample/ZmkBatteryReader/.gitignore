@@ -1,0 +1,47 @@
+## Visual Studio / .NET 標準 .gitignore
+
+# ビルド成果物
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+
+# Visual Studio ユーザー固有ファイル・キャッシュ
+.vs/
+*.rsuser
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# ビルド結果・公開パッケージ
+*.dll
+*.exe
+*.pdb
+*.nupkg
+*.snupkg
+[Pp]ublish/
+
+# テスト結果・カバレッジ
+[Tt]est[Rr]esult*/
+[Bb]uild[Ll]og.*
+*.trx
+*.coverage
+*.coveragexml
+
+# JetBrains Rider
+.idea/
+*.sln.iml
+
+# Visual Studio Code
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# Windows システムファイル
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
